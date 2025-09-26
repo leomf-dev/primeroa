@@ -65,7 +65,8 @@ public class UsuarioController {
 		boolean band=usuarioService.login(usuario);
 		if(band==true) {
 			   model.addAttribute("usuarios", usuarioService.listarTodosUsuario());
-			   model.addAttribute("rolList", rolService.listarTodosRol());			
+			   model.addAttribute("rolList", rolService.listarTodosRol());
+			   System.out.println("Mensaje innecesario");
 			   return  "usuario/index";			
 		}else {
 			return "error_login";
